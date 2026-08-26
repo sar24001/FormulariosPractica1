@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="495.0" prefWidth="759.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="ni.edu.uam.formulariologin.LoginController">
+   <children>
+      <Label alignment="CENTER" layoutX="294.0" layoutY="21.0" prefHeight="61.0" prefWidth="187.0" text="Registro de Usuario">
+         <font>
+            <Font name="System Italic" size="22.0" />
+         </font>
+      </Label>
+      <Label contentDisplay="CENTER" layoutX="338.0" layoutY="83.0" text="Nombre Completo:" />
+      <TextField fx:id="txtNombre" layoutX="236.0" layoutY="118.0" prefHeight="26.0" prefWidth="302.0" promptText="Escriba su nombre aquí" />
+      <Label contentDisplay="CENTER" layoutX="366.0" layoutY="157.0" text="Usuario:" />
+      <TextField fx:id="txtUsuario" layoutX="236.0" layoutY="186.0" prefHeight="26.0" prefWidth="302.0" promptText="Escriba su nombre de usuario" />
+      <Label contentDisplay="CENTER" layoutX="355.0" layoutY="238.0" text="Contraseña:" />
+      <PasswordField fx:id="txtContrasena" layoutX="236.0" layoutY="265.0" prefHeight="26.0" prefWidth="302.0" promptText="Ingrese su contraseña" />
+      <Button fx:id="btnMostrar" layoutX="341.0" layoutY="335.0" mnemonicParsing="false" onAction="#mostrarDatos" style="-fx-background-color: skyblue;" text="Mostrar Datos" />
+      <Label fx:id="lblinfo" layoutX="222.0" layoutY="380.0" text="Cargando inforamcion...l" />
+   </children>
+</AnchorPane>
